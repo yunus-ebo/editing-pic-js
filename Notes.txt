@@ -1,0 +1,17 @@
+1-- .container{
+  display: grid;
+  grid-template-columns: 5fr 3fr;
+}
+means => 5fr == 5 columns , 3fr == 3 columns
+
+2-- upload.onchange => why did we choose (onchange) not (onclick):
+-- that is because javascript deals with [upload] as an array so,
+-- we deal with arrays by (onchange) not (onclick)
+
+3-- files[0] == array[0];
+4-- image.src = file.result ❌ => because the image not be onloaded yet
+-- so the right way is: 
+-- file.onload = function(){
+        image.src = file.result;
+    }
+5-- ctx (context): is a framework from canvas to draw by within canvas
